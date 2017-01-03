@@ -1,1 +1,1 @@
-Sidebar - Loren ipsun Loren ipsun Loren ipsun Loren ipsun Loren ipsun 
+Sidebar - Loren ipsun 
